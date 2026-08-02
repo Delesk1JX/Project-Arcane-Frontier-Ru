@@ -1,4 +1,4 @@
-# Project-Arcane-Frontier-Ru
+# Project Arcane Frontier-Ru
 
 Информация: Перевод квестов в сборке Project - Arcane Frontier (0.1.2e) Ссылка на [сборку](https://www.curseforge.com/minecraft/modpacks/project-arcane-frontier)
 
